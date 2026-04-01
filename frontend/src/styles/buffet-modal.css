@@ -1,0 +1,54 @@
+/* 報餐成功 popup 的卡片樣式（Modal 掛在 body，不能用 scoped） */
+.buffet-success-modal {
+  max-height: 70vh;
+  overflow: auto;
+}
+.buffet-success-card {
+  margin-bottom: 12px;
+  padding: 12px 14px;
+  background: #fafafa;
+  border-radius: 8px;
+  border: 1px solid #f0f0f0;
+}
+.buffet-success-card__no {
+  color: #1890ff;
+  font-weight: 600;
+  margin-bottom: 6px;
+}
+.buffet-success-card__type {
+  color: rgba(0, 0, 0, 0.45);
+  font-size: 13px;
+  margin-bottom: 8px;
+}
+.buffet-success-card__dish {
+  font-size: 14px;
+  line-height: 1.5;
+  margin-bottom: 6px;
+}
+.buffet-success-card__qty {
+  color: #f5222d;
+  font-weight: 600;
+  margin-left: 4px;
+}
+.buffet-success-card__time {
+  color: rgba(0, 0, 0, 0.35);
+  font-size: 12px;
+}
+.buffet-success-modal__orderid {
+  margin-top: 8px;
+  font-size: 12px;
+  color: rgba(0, 0, 0, 0.45);
+}
+.buffet-success-modal__dump {
+  margin-top: 12px;
+  font-size: 12px;
+}
+.buffet-success-modal__pre {
+  max-height: 200px;
+  overflow: auto;
+  font-size: 11px;
+  background: #fff;
+  padding: 8px;
+  border: 1px solid #eee;
+  border-radius: 4px;
+}
